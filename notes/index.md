@@ -7,9 +7,9 @@
 
 ## Latest Finds
 
+- [Optimizing DuckDB Spatial Queries](https://www.geomermaids.com/cookbook/duckdb-spatial/): Cloud-native geospatial formats and DuckDB spatial SQL on GeoParquet. See [[SQL]].
 - [Stop using satellite LST to quantify heat hazard](https://www.linkedin.com/feed/update/urn:li:activity:7478690057026207745/): Why satellite land surface temperature overstates the heat people feel. See [[Climate_Change]].
 - [agribound](https://github.com/montimaj/agribound): A Python toolkit that delineates field boundaries from satellite imagery. See [[Agriculture]].
-- [The Technical Debt of Earth Embedding Products](https://cloudnativegeo.org/blog/2026/02/the-technical-debt-of-earth-embedding-products/): A comparison of Earth embedding products and their storage formats. See [[Remote_Sensing]].
 
 ## Topics
 
@@ -26,3 +26,4 @@
 - [[Deep_Learning]]: Neural networks, foundation models and their applications.
 - [[Embeddings]]: Vector embeddings, including Earth observation embeddings.
 - [[Python]]: Python packages, libraries and tooling.
+- [[SQL]]: SQL databases and query engines, including spatial SQL with DuckDB.
